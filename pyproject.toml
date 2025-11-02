@@ -33,8 +33,8 @@ dependencies = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/yourusername/serial-neopixel"
-"Bug Tracker" = "https://github.com/yourusername/serial-neopixel/issues"
+"Homepage" = "https://github.com/josenk/serial-neo"
+"Bug Tracker" = "https://github.com/josenk/serial-neo/issues"
 
 [tool.setuptools]
 packages = ["serial_neo"]
